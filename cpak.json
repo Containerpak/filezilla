@@ -4,7 +4,7 @@
   "name": "FileZilla",
   "description": "Transfer files with FTP, FTPS and SFTP.",
   "version": "3.69.6",
-  "image": "ghcr.io/containerpak/filezilla@sha256:420679b98f6a916a8c5cd6a490b3cabf5e1cb6227eec8cf92a843ee096cf45ef",
+  "image": "ghcr.io/containerpak/filezilla@sha256:3b357719b15bc2af65d087b2429a5ce9531c2678042bc346c742fcac62a7011f",
   "binaries": [
     "/usr/bin/filezilla"
   ],
